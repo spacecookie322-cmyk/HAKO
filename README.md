@@ -2,6 +2,7 @@
 
 Dieses Repo hält den Fortschritt beim Aufbau des Shopify-Shops **HAKO Kitchen**, damit die Arbeit in einem neuen Chat nahtlos weitergehen kann.
 
+- **Projektregeln, Markenkontext, Ordnerstruktur:** [`CLAUDE.md`](./CLAUDE.md)
 - **Stand/Fahrplan:** [`shop-notiz.md`](./shop-notiz.md) — Wahrheit über das, was gemacht wurde. Was dort nicht steht, existiert für den nächsten Lauf nicht.
 - **Verwendeter Skill:** `shop-aufbau` (liegt lokal unter `~/.claude/skills/shop-aufbau/` in der Claude-Code-Umgebung, nicht in diesem Repo). Fahrplan und Kapitel dort unter `kapitel/`.
 - **Keine Geheimnisse in diesem Repo:** keine Tokens, Passwörter, SMTP-Keys, Steuernummern. Die liegen ausschließlich lokal in `~/.claude/<shop>.env` (0600) bzw. bei den jeweiligen Diensten (Brevo, Cloudflare, Shopify).
