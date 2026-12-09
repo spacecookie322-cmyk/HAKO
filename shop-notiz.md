@@ -1,6 +1,6 @@
 # Shop-Notiz: HAKO Kitchen
 
-Stand: 04.12.2026 (letzter Chat-Durchlauf). Keine Tokens, Passwörter, Steuernummern, Geburtsdaten, Kontonummern — stehen hier bewusst nicht.
+Stand: 09.12.2026 (letzter Chat-Durchlauf). Keine Tokens, Passwörter, Steuernummern, Geburtsdaten, Kontonummern — stehen hier bewusst nicht.
 
 ## Shop
 
@@ -47,7 +47,7 @@ Stand: 04.12.2026 (letzter Chat-Durchlauf). Keine Tokens, Passwörter, Steuernum
 | 4 | Backend geklont / Theme | **ok laut Till** | nicht unabhängig per API verifiziert — im nächsten Chat prüfen |
 | 5 | Payments (Till) | **wahrscheinlich aktiv** | `setupRequired:false`, Wallets vorhanden; mit Till im Admin bestätigen |
 | 6 | Domain verbunden + primär | **ok** | `primaryDomain.host = hakokitchen.de`, `sslEnabled:true`, Redirects korrekt |
-| 7 | Meta-Pixel | **offen, gerade gestartet** | Sicherheits-Check (Browserprofil/IP) und Business-Portfolio-Name noch nicht von Till bestätigt |
+| 7 | Meta-Pixel | **eingerichtet, Feuer-Test offen** | Kanal „Facebook & Instagram“ (Nur Werbeanzeigen) aktiv, Portfolio HAKO, Pixel verknüpft, Advanced Matching an. Events Manager: „Konfiguration abgeschlossen – es wird auf Events gewartet“. Test blockiert durch Passwortseite |
 | 8 | Kaching + erstes Produkt | **offen** | gehört zu Skill `shop`, noch nicht begonnen |
 | – | Go-Live (Till) | **offen** | Passwortschutz bleibt an bis dahin |
 
@@ -55,16 +55,18 @@ Stand: 04.12.2026 (letzter Chat-Durchlauf). Keine Tokens, Passwörter, Steuernum
 
 | Pixel-Name | Pixel-ID | Shop (Handle + Domain) | BM | Datum | Status |
 |---|---|---|---|---|---|
-| — | — | — | — | — | noch nicht angelegt |
+| HAKO Pixel | 1165089399507783 | bpy9av-cg / hakokitchen.de | HAKO (2295483647678506) | 17.11.2026 angelegt, 09.12.2026 verknüpft | aktiv, wartet auf erste Events |
 
 ## Offene Punkte / Entscheidungen von Till
 
-- Welches **Business Portfolio (Business Manager)** soll für den Meta-Pixel verwendet werden?
-- Vor Facebook-Kontakt: Browserprofil/IP-Bestätigung nach Kapitel `meta-pixel.md`, Abschnitt 0 (noch ausstehend).
+- **Feuer-Prüfung Pixel:** Test Events lief am 09.12. auf die Passwortseite (`/password`), keine Events. Nach Go-Live (oder mit Storefront-Passwort im Test-Fenster) erneut prüfen: PageView muss in „Events testen“ ankommen.
+- Pixel ggf. nach Namensregel umbenennen (`HAKO | <neuestes Produkt>`) und an Werbekonto(en) im Portfolio HAKO teilen — noch nicht gemacht.
+- Katalog wurde neu im Portfolio HAKO angelegt (Shopify-Sync, Markt Germany). Produkte im Kanal veröffentlichen, sobald echte Produkte stehen.
+- **Nicht verwechseln:** Portfolio „Shopify: u6xiyg17 1789498999“, Werbekonto 2593542131067907 und Pixel 2425027548237885 gehören zu ROOMIE, nicht HAKO.
 - Theme-Stand (Station 4) und Payments-Status (Station 5) im Admin gegenprüfen, da nicht unabhängig per API verifiziert.
 - Die 2 vorhandenen Produkte: Test- oder Echtprodukte?
-- Passwortschutz-Status vor dem nächsten Schritt im Admin bestätigen.
+- Passwortschutz: am 09.12. aktiv (Shop leitet auf `/password`).
 
 ## Nächster Schritt
 
-Station 7 (Meta-Pixel) fortsetzen: Kapitel `~/.claude/skills/shop-aufbau/kapitel/meta-pixel.md`, Teil 1 „Modus neu", ab Abschnitt 0 (Sicherheitscheck).
+Station 8 (Kaching + erstes Produkt). Davor bzw. nach Go-Live: Feuer-Prüfung des HAKO Pixels nachholen.
